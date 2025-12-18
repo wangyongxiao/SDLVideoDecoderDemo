@@ -96,8 +96,9 @@ static SDL_Texture* texture = NULL;
 // loop: 是否循环播放文件
 void CMFCApplication1Dlg::DecodeThreadProc(bool loop)
 {
-	const char* filePath = "D:\\Users\\Lenovo\\source\\repos\\MFCApplication1\\x64\\Debug\\1m.bin";
+	//const char* filePath = "D:\\Users\\Lenovo\\source\\repos\\MFCApplication1\\x64\\Debug\\1m.bin";
 	//const char* filePath = "./test1.h264";
+	const char* filePath = "1m.bin";
 
 	// 打开文件
 	std::ifstream file(filePath, std::ios::binary | std::ios::ate);
